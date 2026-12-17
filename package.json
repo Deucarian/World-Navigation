@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.world-navigation",
   "version": "0.2.0",
-  "displayName": "Deucarian World Navigation",
+  "displayName": "KernKit World Navigation",
   "description": "Unity-side centralized navigation for registered movement agents, destination movement, supplied waypoint paths, speed adapters, pose adapters, and diagnostics snapshots.",
   "unity": "6000.3",
   "author": {
